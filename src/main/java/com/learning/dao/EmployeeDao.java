@@ -13,10 +13,12 @@ public void updateEmployee(Employee employee)throws SQLException;
 
 public void deleteEmployee(int id);
 
-public Employee getEmployeeById(int id);
+public Employee getEmployeeById(int id)throws SQLException;
 	
-public void printAllEmployee();
-	
+public void printAllEmployee()throws SQLException;
+
+public Employee getEmployeeByName(String name);
+
 public List<Employee> getAllEmployee();
 
 
