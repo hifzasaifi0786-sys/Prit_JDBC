@@ -49,7 +49,21 @@ public class main {
 		//edao.updateEmployee(e);
 		//edao.deleteEmployee(6);
 		//edao.printAllEmployee();
-System.out.println(edao.getEmployeeById(10));
+//System.out.println(edao.getEmployeeById(10));
+
+	//edao.printEmployeeByName("vikas");
+/*
+	SELECT * FROM EMPLOYEE WHERE NAME = 'vikas'
+Id = 1	 Name = vikas	 Gender = male	 Salary = 80000
+Id = 2	 Name = vikas	 Gender = male	 Salary = 80000
+Id = 8	 Name = vikas	 Gender = male	 Salary = 80000
+congratulation............................
+*/
+//ek condition ye hki iise krne duplicate bhi a ja ta h resulset se or SQLInjection h kaho ya fir unprepared kaha m
+	//ek or hai isma galat object pass krne pr sara data de deta hai 
+	edao.printEmployeeByName("jchfg'or '1=1");
+	
+	
 	
 	
  System.out.println("congratulation............................");
