@@ -40,7 +40,7 @@ public class main {
 		//DriverManager.getConnection("jdbc:mysql://localhost:3306/ducat","root","saifi").createStatement().executeUpdate ("insert into employee(id,name,gender,salary) values(11,'Akash','male',80000)");
   
  
-	Employee	 e  = new Employee(13, "Fatima" , "Female", 90000);
+	Employee	 e  = new Employee(18, "Meerab" , "Female", 90000);
 		
 	EmployeeDao edao = new EmployeeDaoImpl(); 
 		
@@ -48,7 +48,8 @@ public class main {
 		//edao.saveEmployee(e);
 		//edao.updateEmployee(e);
 		//edao.deleteEmployee(6);
-		//edao.printAllEmployee();
+
+//edao.printAllEmployee();
 //System.out.println(edao.getEmployeeById(10));
 
 	//edao.printEmployeeByName("vikas");
@@ -61,11 +62,16 @@ congratulation............................
 */
 //ek condition ye hki iise krne duplicate bhi a ja ta h resulset se or SQLInjection h kaho ya fir unprepared kaha m
 	//ek or hai isma galat object pass krne pr sara data de deta hai 
-	edao.printEmployeeByName("jchfg'or '1=1");
+	//edao.printEmployeeByName("jchfg'or '1=1");
+	//ye prepared statement hai 
+	//edao.printEmployeeByName("jchfg'or'1=1");wrong dalne pr ab ye ayegaSELECT * FROM EMPLOYEE WHERE NAME = ?
+
+	//edao.printEmployeeByName("vikas");
 	
-	
-	
-	
+System.out.println(edao.getAllEmployee());
+
+
+
  System.out.println("congratulation............................");
 	
 	

@@ -19,7 +19,9 @@ public void printAllEmployee()throws SQLException;
 
 public void printEmployeeByName(String name)throws SQLException;
 
-public List<Employee> getAllEmployee();
+
+
+List<Employee> getAllEmployee() throws SQLException;
 
 
 
