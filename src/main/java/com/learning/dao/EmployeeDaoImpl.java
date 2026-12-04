@@ -26,6 +26,11 @@ public class EmployeeDaoImpl implements EmployeeDao {
 	public static final String UPDATE_QUERY = "UPDATE EMPLOYEE SET NAME = '%s', SALARY = %d WHERE ID = %d";
 	
 	public static final String DELETE_QUERY = "DELETE FROM EMPLOYEE WHERE ID =   %d";
+
+
+
+
+	private static final Employee[] employee = null;
 	
 	
 	
@@ -149,7 +154,7 @@ while (resultSet.next()) {
 		
 		while (resultSet.next()) {
 		
-		System.out.println("Id = "+resultSet.getInt(1)+"\t Name = "+resultSet.getString(2)+"\t Gender = "+resultSet.getString(3)+"\t Salary = "+resultSet.getInt(4));	
+			System.out.println("Id = "+resultSet.getInt(1)+"\t Name = "+resultSet.getString(2)+"\t Gender = "+resultSet.getString(3)+"\t Salary = "+resultSet.getInt(4));	
 			
 		}
 		
@@ -170,19 +175,20 @@ List<Employee> emps = new ArrayList<>();
 	while (resultSet.next()) {
 	
 	Employee	 e = new Employee();
-		 
+	System.out.println("Id = "+resultSet.getInt(1)+"\t Name = "+resultSet.getString(2)+"\t Gender = "+resultSet.getString(3)+"\t Salary = "+resultSet.getInt(4));	
+	 
 	e.setId(resultSet.getInt(1));
 	e.setName(resultSet.getString(2));
 	e.setGender(resultSet.getString(3));	
 	e.setSalary(resultSet.getInt(4));	
 	emps.add	(e);
 	}
-		
 	
 		return emps;
-	}
-
 	
+	
+
+	}
 	
 	
 	
