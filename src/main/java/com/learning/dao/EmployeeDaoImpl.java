@@ -7,6 +7,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.List;
 import java.sql.SQLException;
 
@@ -19,6 +20,8 @@ public class EmployeeDaoImpl implements EmployeeDao {
 	//public static final String INSERT_QUERY = "INSERT INTO EMPLOYEE (ID, NAME, GENDER, SALARY) VALUES (%d, '%s', '%s', %d)";
 	//ise preparedstatement se krenge 
 	public static final String INSERT_QUERY = "INSERT INTO EMPLOYEE (ID, NAME, GENDER, SALARY) VALUES (?,?,?,?)";
+
+	public static final String INSERT_QUERY_BY_PS = "INSERT INTO EMPLOYEE  VALUES (?,?,?,?)";
 
 	
 	
@@ -231,12 +234,39 @@ System.err.println("SELECT * FROM EMPLOYEE WHERE NAME = ?");
 		System.out.println("Id = "+resultSet.getInt(1)+"\t Name = "+resultSet.getString(2)+"\t Gender = "+resultSet.getString(3)+"\t Salary = "+resultSet.getInt(4));
 	
 		
-		
-			
-			
 		}
 		
 		
 	}
 
-}
+	@Override
+	public void insertBatch() throws SQLException {
+
+	connection.setAutoCommit(false);
+	
+	PreparedStatement ps =  connection.prepareStatement(INSERT_QUERY_BY_PS);
+
+	for(int i = 1; i<=100; i++){
+	
+	ps.setInt(1, 14 + i);	
+	ps.setString	(2,"HIFZA");
+	ps.setString(3,"Male");
+	ps.setInt(4, 50000);	
+		
+	ps.addBatch();	
+	
+	
+	
+	if (i%100==0) {
+	
+		ps.executeBatch();
+		
+		connection.commit();
+	
+	}
+	}
+
+	
+	
+	}}
+

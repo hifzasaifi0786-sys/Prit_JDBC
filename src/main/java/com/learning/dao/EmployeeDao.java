@@ -19,17 +19,15 @@ public void printAllEmployee()throws SQLException;
 
 public void printEmployeeByName(String name)throws SQLException;
 
-
-
 List<Employee> getAllEmployee() throws SQLException;
-
-
 
 
 // public List<Employee> getAllEmployee();
 //means table m kitne bhi list of employee ho skte h sbko woh return kr dega 
-	
-	
+
+
+
+public void insertBatch() throws SQLException; ;	
 	
 	
 	

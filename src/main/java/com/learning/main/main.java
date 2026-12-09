@@ -40,16 +40,16 @@ public class main {
 		//DriverManager.getConnection("jdbc:mysql://localhost:3306/ducat","root","saifi").createStatement().executeUpdate ("insert into employee(id,name,gender,salary) values(11,'Akash','male',80000)");
   
  
-	Employee	 e  = new Employee(18, "Meerab" , "Female", 90000);
+	Employee	 e  = new Employee(20, "AYESHA" , "Female", 90000);
 		
 	EmployeeDao edao = new EmployeeDaoImpl(); 
 		
 		
 		//edao.saveEmployee(e);
 		//edao.updateEmployee(e);
-		//edao.deleteEmployee(6);
+		edao.deleteEmployee(114);
 
-//edao.printAllEmployee();
+	//edao.printAllEmployee();
 //System.out.println(edao.getEmployeeById(10));
 
 	//edao.printEmployeeByName("vikas");
@@ -68,9 +68,9 @@ congratulation............................
 
 	//edao.printEmployeeByName("vikas");
 	
-System.out.println(edao.getAllEmployee());
-
-
+//System.out.println(edao.getAllEmployee());
+edao.printAllEmployee();
+edao.insertBatch();
 
  System.out.println("congratulation............................");
 	
