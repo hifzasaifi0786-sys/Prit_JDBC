@@ -248,7 +248,7 @@ System.err.println("SELECT * FROM EMPLOYEE WHERE NAME = ?");
 
 	for(int i = 1; i<=100; i++){
 	
-	ps.setInt(1, 14 + i);	
+	ps.setInt(1, 12 + i);	
 	ps.setString	(2,"HIFZA");
 	ps.setString(3,"Male");
 	ps.setInt(4, 50000);	
