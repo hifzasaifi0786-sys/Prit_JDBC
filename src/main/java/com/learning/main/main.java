@@ -70,7 +70,7 @@ congratulation............................
 	
 //System.out.println(edao.getAllEmployee());
 edao.printAllEmployee();
-edao.insertBatch();
+//edao.insertBatch();
 
  System.out.println("congratulation............................");
 	
